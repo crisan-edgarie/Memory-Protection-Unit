@@ -1,0 +1,1 @@
+iverilog -g2012 -o ../sim/sim.vvp -c requirements.txt

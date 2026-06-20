@@ -1,0 +1,2 @@
+../testbenches/testbench.v
+-y ../src/
